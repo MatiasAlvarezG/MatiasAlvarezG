@@ -112,8 +112,8 @@ En algunas partes se dará un poco más de contexto para poder entender el valor
             - Carga automática de los datos procesados al área de preparación/espera del almacén de datos.
                 
         - **Capa De Almacenamiento**:
-            - **Modelo analitico**:
-                - Creación del esquema del modelo analatico:
+            - **Modelo analítico**:
+                - Creación del esquema del modelo analítico:
                     - Capas
                         - Área de espera/preparación final: Se aplican los últimos detalles o soluciones de casos que necesitan intervención manual.
                             - Tablas auxiliares especializadas:
@@ -438,7 +438,7 @@ En algunas partes se dará un poco más de contexto para poder entender el valor
 
     - **Validación de Funcionamiento Empresarial**
         - Migración completa de modelo dimensional (6 dimensiones + 3 hechos con SCD Tipo 2).
-        - Consultas SQL distribuidas sobre +100GB de datos históricos.
+        - Consultas SQL distribuidas sobre datos históricos.
         - Tolerancia a fallos demostrada con apagado controlado de DataNodes.
         - Performance comparativa entre estrategias con métricas específicas.
 
